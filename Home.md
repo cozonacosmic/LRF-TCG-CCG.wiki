@@ -8,7 +8,7 @@
 
 <h1>Sistem de Recompense pentru Clasa de Fizică</h1>
 
-<h2>Carduri Comune</h2>
+<h2>Cartonașe Comune</h2>
 <ul>
     <li>Finalizează temele pentru 5 zile consecutive.</li>
     <li>Participă prin a pune sau răspunde la cel puțin o întrebare în fiecare oră timp de o săptămână.</li>
@@ -26,7 +26,7 @@
     <li>Participă la o sesiune de studiu silențios de 30 de minute în clasă.</li>
 </ul>
 
-<h2>Carduri Neobișnuite</h2>
+<h2>Cartonașe Neobișnuite</h2>
 <ul>
     <li>Finalizarea unui mini-proiect, cum ar fi construirea unui model sau prezentarea unui concept specific.</li>
     <li>Organizează și condu o sesiune de tutorat pentru colegi.</li>
@@ -39,7 +39,7 @@
     <li>Condu o discuție de clasă sau ajută la explicarea unui concept colegilor.</li>
 </ul>
 
-<h2>Carduri Rare</h2>
+<h2>Cartonașe Rare</h2>
 <ul>
     <li>Finalizează cu succes un proiect de grup ca lider de echipă.</li>
     <li>Prezentare a unui concept dificil clasei într-o manieră interesantă și informativă.</li>
@@ -53,7 +53,7 @@
     <li>Realizează și prezintă un proiect de cercetare pe un subiect științific.</li>
 </ul>
 
-<h2>Carduri Super Rare</h2>
+<h2>Cartonașe Super Rare</h2>
 <ul>
     <li>Obține cel mai mare scor din clasă la un test sau examen major.</li>
     <li>Câștigă un premiu la o expoziție științifică sau competiție.</li>
@@ -65,7 +65,7 @@
     <li>Oferă o contribuție excepțională și colaborare într-un proiect de grup provocator.</li>
 </ul>
 
-<h2>Carduri Epice</h2>
+<h2>Cartonașe Epice</h2>
 <ul>
     <li>Obține prezență perfectă timp de un semestru întreg fără absențe sau întârzieri.</li>
     <li>Obține peste 90% la toate testele într-un termen întreg.</li>
@@ -73,7 +73,7 @@
     <li>Fii mentor pentru colegii tăi sau elevi mai tineri timp de un semestru întreg.</li>
 </ul>
 
-<h2>Carduri Legendare</h2>
+<h2>Cartonașe Legendare</h2>
 <ul>
     <li>Finalizează toate temele perfect timp de un semestru întreg.</li>
     <li>Obține 100% la fiecare test, quiz și temă pe parcursul unei perioade de notare.</li>
