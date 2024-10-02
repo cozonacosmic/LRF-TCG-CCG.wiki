@@ -1,4 +1,4 @@
-Welcome to the LRF-TCG-CCG wiki!
+``Welcome to the LRF-TCG-CCG wiki!
 
 <!DOCTYPE html>
 <html lang="ro">
@@ -6,44 +6,7 @@ Welcome to the LRF-TCG-CCG wiki!
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sistem de Recompense pentru Clasa de Fizică</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-            background-color: #f9f9f9;
-        }
-        h1, h2 {
-            color: #2a2a2a;
-        }
-        h1 {
-            text-align: center;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin: 20px 0;
-        }
-        table, th, td {
-            border: 1px solid #ddd;
-        }
-        th, td {
-            padding: 12px;
-            text-align: left;
-        }
-        th {
-            background-color: #f4f4f4;
-        }
-        tr:nth-child(even) {
-            background-color: #f9f9f9;
-        }
-        ul {
-            list-style-type: square;
-        }
-        p {
-            font-size: 1.1em;
-            color: #333;
-        }
-    </style>
+    
 </head>
 <body>
 
