@@ -5,7 +5,6 @@ Welcome to the LRF-TCG-CCG wiki!
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-Sistem de Recompense pentru Clasa de Fizică
     
 </head>
 <body>
