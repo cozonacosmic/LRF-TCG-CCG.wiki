@@ -6,7 +6,7 @@
 </head>
 <body>
 
-<h1>Sistem de Recompense pentru Clasa de Fizică</h1>
+<h1>Sistem de Recompense pentru Ora de Fizică</h1>
 
 <h2>Cartonașe Comune</h2>
 <ul>
